@@ -1,7 +1,7 @@
 import requests
 
 
-url = 'http://127.0.0.1:5000/api/vendedores'
+url = 'https://flask-api-vendas.onrender.com/api/vendedores'
 
 response = requests.get(url)
 dados = response.json()
